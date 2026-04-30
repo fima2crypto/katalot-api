@@ -1,0 +1,99 @@
+=== RetExtraParam1 RAW (500 chars) ===
+                 <div class="porlet border"> 
+
+                     <div class="header"> 
+
+                         <div class="header-title text-center border-bottom padding_top_30 padding_bottom_20"> 
+
+                             <div class="chitietketqua_title"> 
+
+                                   <img  src="https://media.vietlott.vn//main/06.2018/cms/game/mega-645_full-color_cut-copy.png" alt=""> 
+
+                                   <h4>Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng MEGA 6/45</h4>
+
+           
+
+=== TAT CA SPAN ===
+  class=['bong_tron']  text='12'
+  class=['bong_tron']  text='18'
+  class=['bong_tron']  text='22'
+  class=['bong_tron']  text='25'
+  class=['bong_tron']  text='31'
+  class=['bong_tron', 'no-margin-right']  text='41'
+
+=== RetExtraParam2 TR ROWS ===
+row[0] len=4:
+  col[0]: tag=th attrs={} text='Giß║úi th╞░ß╗ƒng'
+  col[1]: tag=th attrs={} text='Kß║┐t quß║ú'
+  col[2]: tag=th attrs={'class': ['text-right']} text='Sß╗æ l╞░ß╗úng giß║úi'
+  col[3]: tag=th attrs={'class': ['text-right']} text='Gi├í trß╗ï giß║úi (─æß╗ông)'
+row[0] len=4:
+  col[0]: tag=th attrs={} text='Giß║úi th╞░ß╗ƒng'
+  col[1]: tag=th attrs={} text='Kß║┐t quß║ú'
+  col[2]: tag=th attrs={'class': ['text-right']} text='Sß╗æ l╞░ß╗úng giß║úi'
+  col[3]: tag=th attrs={'class': ['text-right']} text='Gi├í trß╗ï giß║úi (─æß╗ông)'
+row[0] len=4:
+  col[0]: tag=th attrs={} text='Giß║úi th╞░ß╗ƒng'
+  col[1]: tag=th attrs={} text='Kß║┐t quß║ú'
+  col[2]: tag=th attrs={'class': ['text-right']} text='Sß╗æ l╞░ß╗úng giß║úi'
+  col[3]: tag=th attrs={'class': ['text-right']} text='Gi├í trß╗ï giß║úi (─æß╗ông)'
+row[1] len=4:
+  col[0]: tag=td attrs={} text='Jackpot'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='0'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='13.356.474.500'
+row[1] len=4:
+  col[0]: tag=td attrs={} text='Jackpot'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='0'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='13.356.474.500'
+row[1] len=4:
+  col[0]: tag=td attrs={} text='Jackpot'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='0'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='13.356.474.500'
+row[2] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Nhß║Ñt'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='22'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='10.000.000'
+row[2] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Nhß║Ñt'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='22'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='10.000.000'
+row[2] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Nhß║Ñt'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='22'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='10.000.000'
+row[3] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Nh├¼'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='840'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='300.000'
+row[3] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Nh├¼'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='840'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='300.000'
+row[3] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Nh├¼'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='840'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='300.000'
+row[4] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Ba'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='13.961'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='30.000'
+row[4] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Ba'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='13.961'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='30.000'
+row[4] len=4:
+  col[0]: tag=td attrs={} text='Giß║úi Ba'
+  col[1]: tag=td attrs={'class': ['color_red'], 'nowrap': ''} text='O O O'
+  col[2]: tag=td attrs={'class': ['text-right']} text='13.961'
+  col[3]: tag=td attrs={'class': ['color_red', 'text-right']} text='30.000'

@@ -1,0 +1,362 @@
+Status: 200
+'#0275867' in text: True
+'275867' in text: True
+
+=== TAT CA SPAN CO SO ===
+  class=['bong_tron', 'small'] text='01'
+  class=['bong_tron', 'small'] text='09'
+  class=['bong_tron', 'small'] text='10'
+  class=['bong_tron', 'small'] text='17'
+  class=['bong_tron', 'small'] text='19'
+  class=['bong_tron', 'small'] text='23'
+  class=['bong_tron', 'small'] text='26'
+  class=['bong_tron', 'small'] text='29'
+  class=['bong_tron', 'small'] text='35'
+  class=['bong_tron', 'small'] text='43'
+  class=['bong_tron', 'small'] text='45'
+  class=['bong_tron', 'small'] text='46'
+  class=['bong_tron', 'small'] text='52'
+  class=['bong_tron', 'small'] text='57'
+  class=['bong_tron', 'small'] text='58'
+  class=['bong_tron', 'small'] text='60'
+  class=['bong_tron', 'small'] text='61'
+  class=['bong_tron', 'small'] text='63'
+  class=['bong_tron', 'small'] text='65'
+  class=['bong_tron', 'small'] text='71'
+
+=== DIV CO THE CHUA SO KET QUA ===
+  class=['chitietketqua', 'megaKeno'] text='<< Kß╗│ tr╞░ß╗¢cDanh s├ích kß║┐t quß║úNg├áy quayKß╗│ quayKß║┐t quß║ú01/04/2026#02758670109101719232629354345465257586'
+  class=['day_so_ket_qua_v2'] text='0109101719232629354345465257586061636571'
+
+=== TAB PANE ===
+So tab-pane: 12
+  pane[0] id=tab-1 class=['tab-pane', 'active'] len=374
+  pane[1] id=tab-2 class=['tab-pane'] len=355
+  pane[2] id=tab-3 class=['tab-pane'] len=335
+
+=== TABLES ===
+  table[0] rows=72
+    row[0]: ['Ng├áy quayKß╗│ quayKß║┐t quß║ú', 'Kß╗│ quayKß║┐t quß║ú', 'Kß║┐t quß║ú']
+    row[1]: ['']
+    row[2]: ['01/04/2026', '#0275867', '0109101719232629354345465257586061636571']
+  table[1] rows=1
+    row[0]: ['C', 'CHß║┤N', '6']
+  table[2] rows=1
+    row[0]: ['>', 'Lß╗ÜN', '11']
+  table[3] rows=1
+    row[0]: ['L', 'Lß║║', '14']
+  table[4] rows=1
+    row[0]: ['<', 'NHß╗Ä', '9']
+  table[5] rows=8
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 10 trong 20 sß╗æ', '2.000.000.000 ─æ']
+    row[2]: ['Tr├╣ng 09 trong 20 sß╗æ', '150.000.000 ─æ']
+  table[6] rows=8
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 09 trong 20 sß╗æ', '800.000.000 ─æ']
+    row[2]: ['Tr├╣ng 08 trong 20 sß╗æ', '12.000.000 ─æ']
+  table[7] rows=7
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 08 trong 20 sß╗æ', '200.000.000 ─æ']
+    row[2]: ['Tr├╣ng 07 trong 20 sß╗æ', '5.000.000 ─æ']
+  table[8] rows=6
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 07 trong 20 sß╗æ', '40.000.000 ─æ']
+    row[2]: ['Tr├╣ng 06 trong 20 sß╗æ', '1.200.000 ─æ']
+  table[9] rows=5
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 06 trong 20 sß╗æ', '12.500.000 ─æ']
+    row[2]: ['Tr├╣ng 05 trong 20 sß╗æ', '450.000 ─æ']
+  table[10] rows=4
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 05 trong 20 sß╗æ', '4.400.000 ─æ']
+    row[2]: ['Tr├╣ng 04 trong 20 sß╗æ', '0 ─æ ( Sß╗æ l╞░ß╗úng: 4 )']
+  table[11] rows=4
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 04 trong 20 sß╗æ', '400.000 ─æ ( Sß╗æ l╞░ß╗úng: 1 )']
+    row[2]: ['Tr├╣ng 03 trong 20 sß╗æ', '50.000 ─æ ( Sß╗æ l╞░ß╗úng: 3 )']
+  table[12] rows=3
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 03 trong 20 sß╗æ', '200.000 ─æ ( Sß╗æ l╞░ß╗úng: 2 )']
+    row[2]: ['Tr├╣ng 02 trong 20 sß╗æ', '20.000 ─æ ( Sß╗æ l╞░ß╗úng: 10 )']
+  table[13] rows=2
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 02 trong 20 sß╗æ', '90.000 ─æ ( Sß╗æ l╞░ß╗úng: 42 )']
+  table[14] rows=2
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Tr├╣ng 01 trong 20 sß╗æ', '20.000 ─æ ( Sß╗æ l╞░ß╗úng: 18 )']
+  table[15] rows=8
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['15 sß╗æ trß╗ƒ l├¬n l├á sß╗æ chß║╡n', '200.000 ─æß╗ông']
+    row[2]: ['13 hoß║╖c 14 sß╗æ l├á sß╗æ chß║╡n', '40.000 ─æß╗ông']
+  table[16] rows=6
+    row[0]: ['X├íc ─æß╗ïnh kß║┐t quß║ú', 'Gi├í trß╗ï tr├║ng th╞░ß╗ƒng (Sß╗æ l╞░ß╗úng tr├║ng th╞░']
+    row[1]: ['Lß╗¢n tß╗½ 13 sß╗æ trß╗ƒ l├¬n tß╗½ 41-80', '26.000 ─æß╗ông']
+    row[2]: ['Lß╗¢n tß╗½ 11 hoß║╖c 12 sß╗æ tß╗½ 41-80', '10.000 ─æß╗ông  (8)']
+
+=== RAW HTML (2000 chars) ===
+
+
+
+
+<html lang="vi">
+
+<head>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,requiresActiveX=true" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+    <meta http-equiv="content-language" content="vi" />
+
+    
+
+	<title>Vietlott</title>
+
+	
+
+    <meta property="og:type" content="article" />
+
+    <meta name="keywords" content="Vietlott" />
+
+    <meta name="description" content="C&#244;ng ty Xß╗ò sß╗æ ─æiß╗çn to&#225;n Viß╗çt Nam - Vietlott Cung cß║Ñp c&#225;c sß║ún phß║⌐m Xß╗ò sß╗æ tß╗▒ chß╗ìn sß╗æ ─æiß╗çn to&#225;n, mang lß║íi C╞í hß╗Öi tß╗æt h╞ín cho cß╗Öng ─æß╗ông" />
+
+    <meta name="robots" content="index, follow" />
+
+    <meta name="msvalidate.01" content="" />
+
+    <meta name="google-site-verification" content="" />
+
+    <link rel="canonical" href="https://vietlott.vn/vi/home" />
+
+    <link rel="shortcut icon" href="/favicon.ico" type="image/png">
+
+    <meta property="fb:app_id" content="338031189862056" />
+
+    
+
+    <meta property="og:title" content="Vietlott" />
+
+    <meta property="og:description" content="C&#244;ng ty Xß╗ò sß╗æ ─æiß╗çn to&#225;n Viß╗çt Nam - Vietlott Cung cß║Ñp c&#225;c sß║ún phß║⌐m Xß╗ò sß╗æ tß╗▒ chß╗ìn sß╗æ ─æiß╗çn to&#225;n, mang lß║íi C╞í hß╗Öi tß╗æt h╞ín cho cß╗Öng ─æß╗ông" />
+
+    <meta property="og:image" content="https://vietlott.vn/Content/images/logo-vietlott-300x300.jpg" />
+
+    <meta property="og:image:type" content="image/jpg">
+
+    <meta property="og:image:width" content="200">
+
+    <meta property="og:image:height" content="200">
+
+    <meta name="author" content="Powered by CMC" />
+
+
+
+	
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS -->
+
+    
+
+	
+
+    
+
+	<link rel="stylesheet" href="/slick/slick.css" type="text/css">
+
+    <link rel="stylesheet" href="/slick/slick-theme.css" type="text/css" >
+
+	
+
+	
+
+	<link rel="stylesheet" href="/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="/css/bootstrap-theme.min.css">
+
+	
+
+	<link 
+
+=== RAW HTML (2000 chars) ===
+
+
+
+
+<html lang="vi">
+
+<head>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,requiresActiveX=true" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+    <meta http-equiv="content-language" content="vi" />
+
+    
+
+	<title>Vietlott</title>
+
+	
+
+    <meta property="og:type" content="article" />
+
+    <meta name="keywords" content="Vietlott" />
+
+    <meta name="description" content="C&#244;ng ty Xß╗ò sß╗æ ─æiß╗çn to&#225;n Viß╗çt Nam - Vietlott Cung cß║Ñp c&#225;c sß║ún phß║⌐m Xß╗ò sß╗æ tß╗▒ chß╗ìn sß╗æ ─æiß╗çn to&#225;n, mang lß║íi C╞í hß╗Öi tß╗æt h╞ín cho cß╗Öng ─æß╗ông" />
+
+    <meta name="robots" content="index, follow" />
+
+    <meta name="msvalidate.01" content="" />
+
+    <meta name="google-site-verification" content="" />
+
+    <link rel="canonical" href="https://vietlott.vn/vi/home" />
+
+    <link rel="shortcut icon" href="/favicon.ico" type="image/png">
+
+    <meta property="fb:app_id" content="338031189862056" />
+
+    
+
+    <meta property="og:title" content="Vietlott" />
+
+    <meta property="og:description" content="C&#244;ng ty Xß╗ò sß╗æ ─æiß╗çn to&#225;n Viß╗çt Nam - Vietlott Cung cß║Ñp c&#225;c sß║ún phß║⌐m Xß╗ò sß╗æ tß╗▒ chß╗ìn sß╗æ ─æiß╗çn to&#225;n, mang lß║íi C╞í hß╗Öi tß╗æt h╞ín cho cß╗Öng ─æß╗ông" />
+
+    <meta property="og:image" content="https://vietlott.vn/Content/images/logo-vietlott-300x300.jpg" />
+
+    <meta property="og:image:type" content="image/jpg">
+
+    <meta property="og:image:width" content="200">
+
+    <meta property="og:image:height" content="200">
+
+    <meta name="author" content="Powered by CMC" />
+
+
+
+	
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS -->
+
+    
+
+	
+
+    
+
+	<link rel="stylesheet" href="/slick/slick.css" type="text/css">
+
+    <link rel="stylesheet" href="/slick/slick-theme.css" type="text/css" >
+
+	
+
+	
+
+	<link rel="stylesheet" href="/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="/css/bootstrap-theme.min.css">
+
+	
+
+	<link 
+
+=== RAW HTML (2000 chars) ===
+
+
+
+
+<html lang="vi">
+
+<head>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,requiresActiveX=true" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+    <meta http-equiv="content-language" content="vi" />
+
+    
+
+	<title>Vietlott</title>
+
+	
+
+    <meta property="og:type" content="article" />
+
+    <meta name="keywords" content="Vietlott" />
+
+    <meta name="description" content="C&#244;ng ty Xß╗ò sß╗æ ─æiß╗çn to&#225;n Viß╗çt Nam - Vietlott Cung cß║Ñp c&#225;c sß║ún phß║⌐m Xß╗ò sß╗æ tß╗▒ chß╗ìn sß╗æ ─æiß╗çn to&#225;n, mang lß║íi C╞í hß╗Öi tß╗æt h╞ín cho cß╗Öng ─æß╗ông" />
+
+    <meta name="robots" content="index, follow" />
+
+    <meta name="msvalidate.01" content="" />
+
+    <meta name="google-site-verification" content="" />
+
+    <link rel="canonical" href="https://vietlott.vn/vi/home" />
+
+    <link rel="shortcut icon" href="/favicon.ico" type="image/png">
+
+    <meta property="fb:app_id" content="338031189862056" />
+
+    
+
+    <meta property="og:title" content="Vietlott" />
+
+    <meta property="og:description" content="C&#244;ng ty Xß╗ò sß╗æ ─æiß╗çn to&#225;n Viß╗çt Nam - Vietlott Cung cß║Ñp c&#225;c sß║ún phß║⌐m Xß╗ò sß╗æ tß╗▒ chß╗ìn sß╗æ ─æiß╗çn to&#225;n, mang lß║íi C╞í hß╗Öi tß╗æt h╞ín cho cß╗Öng ─æß╗ông" />
+
+    <meta property="og:image" content="https://vietlott.vn/Content/images/logo-vietlott-300x300.jpg" />
+
+    <meta property="og:image:type" content="image/jpg">
+
+    <meta property="og:image:width" content="200">
+
+    <meta property="og:image:height" content="200">
+
+    <meta name="author" content="Powered by CMC" />
+
+
+
+	
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS -->
+
+    
+
+	
+
+    
+
+	<link rel="stylesheet" href="/slick/slick.css" type="text/css">
+
+    <link rel="stylesheet" href="/slick/slick-theme.css" type="text/css" >
+
+	
+
+	
+
+	<link rel="stylesheet" href="/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="/css/bootstrap-theme.min.css">
+
+	
+
+	<link 

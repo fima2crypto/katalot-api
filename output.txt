@@ -1,0 +1,1584 @@
+
+============================================================
+  DEBUG Max 3D Pro - Ky 00717
+============================================================
+
+[STEP] Thu tat ca endpoint x method...
+
+  [XX] ServerSideDrawResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] GetDrawResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] DrawResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] GetResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] ServerSideGetDrawResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] ServerSideDrawResultNew
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] ServerSideDrawResult
+       Vietlott.PlugIn.WebParts.Game3DResultDetailWebPart,Vietlott.PlugIn.Web
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] GetDrawResult
+       Vietlott.PlugIn.WebParts.Game3DResultDetailWebPart,Vietlott.PlugIn.Web
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [OK] ServerSideDrawResult
+       Vietlott.PlugIn.WebParts.GameMax3DProResultDetailWebPart,Vietlott.Plug
+       Status=200 | {"value":{"HtmlContent":null,"InfoMessage":null,"JsonData":"","Error":false,"Target":"_self","SaveFile":null,"RetNumber"
+
+  [??] GetDrawResult
+       Vietlott.PlugIn.WebParts.GameMax3DProResultDetailWebPart,Vietlott.Plug
+       Status=500 | <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+        <meta name="viewport" content="width=
+
+
+============================================================
+  THANH CONG!
+  Endpoint : https://vietlott.vn/ajaxpro/Vietlott.PlugIn.WebParts.GameMax3DProResultDetailWebPart,Vietlott.PlugIn.WebParts.ashx
+  Method   : ServerSideDrawResult
+  Keys     : ['HtmlContent', 'InfoMessage', 'JsonData', 'Error', 'Target', 'SaveFile', 'RetNumber', 'RetNumber1', 'RetNumber2', 'RetNumber3', 'RetNumber4', 'RetNumber5', 'RetDecimal', 'RetDecimal1', 'RetDecimal2', 'RetDecimal3', 'RetDecimal4', 'RetDecimal5', 'RetExtraParam', 'RetExtraParam1', 'RetExtraParam2', 'RetExtraParam3', 'RetExtraParam4', 'RetExtraParam5', 'RetBoolean', 'RefKeyId', 'RetUrl', 'RetTarget', 'FocusControl', 'RetObject', 'RetObject1', 'RetObject2', 'RetObject3', 'RetObject4', 'RetObject5', 'RetBytes']
+============================================================
+
+============================================================
+  [RetExtraParam1] Raw HTML:
+============================================================
+                  <div class="porlet border"> 
+
+                      <div class="header"> 
+
+                          <div class="header-title text-center border-bottom padding_top_30 padding_bottom_20"> 
+
+                              <div class="chitietketqua_title"> 
+
+                                 <img  src="https://media.vietlott.vn//main/logo/logomax3dpro.png" alt="Max3d Pro"> 
+
+                                   <h4>Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D Pro</h4>
+
+                                  <h5>Kß╗│ quay th╞░ß╗ƒng <b>#00717</b> ng├áy <b>23/04/2026</b></h5> 
+
+                              </div><!-- /chitietketqua_title --> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+                          <div class="box_kqtt_nd_chinh"> 
+
+                              <div class="tong_day_so_ket_qua text-center"> 
+
+                                  <div class="row"> 
+
+                                      <h5>Giß║úi ─Éß║╖c biß╗çt</h5> 
+
+                                      <div class="col-xs-6 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">2</span><span class="bong_tron tiny">3</span><span class="bong_tron tiny">7</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-6 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">5</span><span class="bong_tron tiny no-margin-right">6</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="clearfix visible-lg"></div> 
+
+                                      <div class="col-xs-12" style="text-align:center"><h5>Giß║úi Nhß║Ñt</h5></div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 "> 
+
+		                                        <span class="bong_tron tiny">4</span><span class="bong_tron tiny">5</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2" > 
+
+		                                        <span class="bong_tron tiny">7</span><span class="bong_tron tiny">0</span><span class="bong_tron tiny no-margin-right">3</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 ""> 
+
+		                                        <span class="bong_tron tiny">8</span><span class="bong_tron tiny">4</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2" > 
+
+		                                        <span class="bong_tron tiny">4</span><span class="bong_tron tiny">2</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="clearfix visible-lg"></div> 
+
+                                      <div class="col-xs-12" style="text-align:center"><h5>Giß║úi Nh├¼</h5></div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 " style="padding-right:10px"> 
+
+		                                        <span class="bong_tron tiny">1</span><span class="bong_tron tiny">9</span><span class="bong_tron tiny no-margin-right">3</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 align_left_up_768" style="padding-left:10px"> 
+
+		                                        <span class="bong_tron tiny">8</span><span class="bong_tron tiny">8</span><span class="bong_tron tiny no-margin-right">9</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">8</span><span class="bong_tron tiny">1</span><span class="bong_tron tiny no-margin-right">0</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 " style="padding-right:10px"> 
+
+		                                        <span class="bong_tron tiny">7</span><span class="bong_tron tiny">1</span><span class="bong_tron tiny no-margin-right">5</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 align_left_up_768" style="padding-left:10px"> 
+
+		                                        <span class="bong_tron tiny">1</span><span class="bong_tron tiny">8</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">5</span><span class="bong_tron tiny no-margin-right">0</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="clearfix visible-lg"></div> 
+
+                                      <div class="col-xs-12" style="text-align:center"><h5>Giß║úi Ba</h5></div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 "> 
+
+		                                        <span class="bong_tron tiny">6</span><span class="bong_tron tiny">7</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">7</span><span class="bong_tron tiny no-margin-right">7</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">9</span><span class="bong_tron tiny">3</span><span class="bong_tron tiny no-margin-right">5</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 "> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">6</span><span class="bong_tron tiny no-margin-right">6</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">2</span><span class="bong_tron tiny">4</span><span class="bong_tron tiny no-margin-right">3</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">5</span><span class="bong_tron tiny">7</span><span class="bong_tron tiny no-margin-right">9</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">3</span><span class="bong_tron tiny no-margin-right">1</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">4</span><span class="bong_tron tiny">2</span><span class="bong_tron tiny no-margin-right">7</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                  </div> 
+
+                           <div class="btn_chuyendulieu"> 
+
+   <a class="btn_chuyendulieu_left" href="javascript:ClientDrawResult('00716');" title="Xem kß║┐t quß║ú kß╗│ quay tr╞░ß╗¢c"><i class="fas fa-angle-left"></i></a> 
+
+   <a class="btn_chuyendulieu_right tat-nutchuyen" title="─Éang l├á kß╗│ hiß╗çn tß║íi ch╞░a c├│ kß║┐t quß║ú kß╗│ quay sau"><i class="fas fa-angle-right"></i></a> 
+
+    </div><!-- /btn_chuyendulieu --> 
+
+                              </div><!-- /tong_day_so_ket_qua --> 
+
+                          <div class="header-title text-center padding_top_30"> 
+
+   <p   class="box_kqtt_nd_note color_red">C├íc con sß╗æ dß╗▒ th╞░ß╗ƒng phß║úi tr├╣ng vß╗¢i sß╗æ kß║┐t quß║ú theo ─æ├║ng thß╗⌐ tß╗▒ </p> 
+
+  		        <p><strong>Truyß╗ün H├¼nh Trß╗▒c Tiß║┐p Tr├¬n K├¬nh TodayTV - SCTV2</strong></p> 
+
+                 <strong><p>Tß╗½ 18h00 ΓÇô 18h30 Thß╗⌐ 3 - Thß╗⌐ 5 - Thß╗⌐ 7<strong></p> 
+
+                     </div>
+
+                 </div> 
+
+                     </div> 
+
+                      <!-- /.content --> 
+
+                      <div class="footer hidden"> 
+
+                      </div> 
+
+                      <!-- /.footer --> 
+
+                  </div> 
+
+                  <!-- /.porlet --> 
+
+
+
+  Parsed:
+    <h5> class=[]  text='Kß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026'
+    <h5> class=[]  text='Giß║úi ─Éß║╖c biß╗çt'
+    <h5> class=[]  text='Giß║úi Nhß║Ñt'
+    <h5> class=[]  text='Giß║úi Nh├¼'
+    <h5> class=[]  text='Giß║úi Ba'
+    <h4> class=[]  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D Pro'
+    <span> class=['bong_tron', 'tiny']  text='2'
+    <span> class=['bong_tron', 'tiny']  text='3'
+    <span> class=['bong_tron', 'tiny']  text='7'
+    <span> class=['bong_tron', 'tiny']  text='0'
+    <span> class=['bong_tron', 'tiny']  text='5'
+    <span> class=['bong_tron', 'tiny', 'no-margin-right']  text='6'
+    <span> class=['bong_tron', 'tiny']  text='4'
+    <span> class=['bong_tron', 'tiny']  text='5'
+    <div> class=['porlet', 'border']  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D ProKß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026Giß║úi ─Éß║╖c biß╗çt237056Giß║úi Nhß║Ñt45'
+    <div> class=['header']  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D ProKß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026'
+    <div> class=['header-title', 'text-center', 'border-bottom', 'padding_top_30', 'padding_bottom_20']  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D ProKß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026'
+    <div> class=['chitietketqua_title']  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D ProKß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026'
+    <div> class=['content']  text='Giß║úi ─Éß║╖c biß╗çt237056Giß║úi Nhß║Ñt454703844424Giß║úi Nh├¼193889810715184050Giß║úi Ba674077935066243579031427C├íc'
+    <div> class=['box_kqtt_nd_chinh']  text='Giß║úi ─Éß║╖c biß╗çt237056Giß║úi Nhß║Ñt454703844424Giß║úi Nh├¼193889810715184050Giß║úi Ba674077935066243579031427C├íc'
+    <div> class=['tong_day_so_ket_qua', 'text-center']  text='Giß║úi ─Éß║╖c biß╗çt237056Giß║úi Nhß║Ñt454703844424Giß║úi Nh├¼193889810715184050Giß║úi Ba674077935066243579031427'
+
+============================================================
+  [RetExtraParam2] Raw HTML:
+============================================================
+                  <div class="porlet"> 
+
+                      <div class="header hidden"> 
+
+                          <div class="header-title"> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+ <script>
+
+   function ShowMax3DPro()
+
+   {
+
+       document.getElementById('divMax3DPro').style.display='block';
+
+       document.getElementById('divMax3DProPlus').style.display='none';
+
+       document.getElementById('li3dPlus').className ='';
+
+       document.getElementById('li3d').className ='selected';
+
+       document.getElementById('a3dPlus').className ='linkTab';
+
+       document.getElementById('a3d').className ='linkTabSelected';
+
+   }
+
+   function ShowMax3DProPlus()
+
+   {
+
+       document.getElementById('divMax3DPro').style.display='none';
+
+       document.getElementById('divMax3DProPlus').style.display='block';
+
+       document.getElementById('li3d').className ='';
+
+       document.getElementById('li3dPlus').className ='selected';
+
+       document.getElementById('a3d').className ='linkTab';
+
+       document.getElementById('a3dPlus').className ='linkTabSelected';
+
+   }
+
+ </script>
+
+ <div class="chitietketqua_table Max3DPro_table table-responsive"> 
+
+     <div id="divMax3DProPlus">
+
+     <table class="table table-hover"> 
+
+         <thead> 
+
+             <tr> 
+
+                 <th nowrap>Giß║úi th╞░ß╗ƒng</th> 
+
+                 <th nowrap>Kß║┐t quß║ú</th> 
+
+                 <th nowrap class="text-right">SL giß║úi</th> 
+
+                 <th nowrap class="text-right">Gi├í trß╗ï</th> 
+
+             </tr> 
+
+         </thead> 
+
+         <tbody> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi ─Éß║╖c biß╗çt</td> 
+
+                 <td style="vertical-align:text-top">
+
+                       <div><span class="red">237</span> <span class="red">056</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">0</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">2.000.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi phß╗Ñ ─Éß║╖c biß╗çt</td> 
+
+                 <td style="vertical-align:text-top">
+
+                       <div><span class="red">056</span> <span class="red">237</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">0</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">400.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi Nhß║Ñt</td> 
+
+                 <td style="vertical-align:text-top">
+
+                       <div>Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 4 bß╗Ö ba sß╗æ</div>
+
+                       <div><span class="red">454</span> <span class="red">703</span> <span class="red">844</span> <span class="red">424</span>  </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">3</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">30.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi Nh├¼</td> 
+
+                 <td  style="vertical-align:text-top">
+
+                       Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 6 bß╗Ö ba sß╗æ
+
+                       <div> <span class="red">193</span> <span class="red">889</span> <span class="red">810</span> </div>
+
+                       <div> <span class="red">715</span> <span class="red">184</span> <span class="red">050</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">0</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">10.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi Ba</td> 
+
+                 <td  style="vertical-align:text-top">Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 8 bß╗Ö ba sß╗æ
+
+                       <div> <span class="red">674</span> <span class="red">077</span> <span class="red">935</span>  <span class="red">066</span> </div>
+
+                       <div> <span class="red">243</span> <span class="red">579</span> <span class="red">031</span>  <span class="red">427</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">4</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">4.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi t╞░</td> 
+
+                 <td  style="vertical-align:text-top">
+
+Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 20 bß╗Ö ba sß╗æ
+
+                       <div> <span class="red">237</span> <span class="red">056</span> <span class="red">454</span>  <span class="red">703</span> <span class="red">844</span> <span class="red">424</span> </div>
+
+                       <div> <span class="red">193</span> <span class="red">889</span>  <span class="red">810</span> <span class="red">715</span> <span class="red">184</span> <span class="red">050</span> </div>
+
+                       <div> <span class="red">674</span>  <span class="red">077</span> <span class="red">935</span> <span class="red">066</span> <span class="red">243</span> <span class="red">579</span>   </div>
+
+                       <div> <span class="red">031</span> <span class="red">427</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">59</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">1.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi n─âm</td> 
+
+                 <td  style="vertical-align:text-top">Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 2 bß╗Ö ba sß╗æ 
+
+                       <div> <span class="red">237</span>  <span class="red">056</span>  </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">671</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">100.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi s├íu</td> 
+
+                 <td  style="vertical-align:text-top">Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 18 bß╗Ö ba sß╗æ 
+
+                       <div>  <span class="red">454</span>  <span class="red">703</span> <span class="red">844</span> <span class="red">424</span> <span class="red">193</span>  <span class="red">889</span>  </div>
+
+                       <div>  <span class="red">810</span> <span class="red">715</span> <span class="red">184</span> <span class="red">050</span> <span class="red">674</span>  <span class="red">077</span></div> 
+
+                       <div>   <span class="red">935</span> <span class="red">066</span> <span class="red">243</span> <span class="red">579</span> <span class="red">031</span>  <span class="red">427</span></div> 
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">5.325</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">40.000</td> 
+
+             </tr> 
+
+         </tbody> 
+
+     </table> 
+
+   </div>
+
+<style>.red{color:red !important;padding-right:12px;} .or{padding-right:10px !important;}</style>
+
+        <div class="extra-button">
+
+           <a class="choi_ngay" href="/vi/trung-thuong/ket-qua-trung-thuong/winning-number-max-3Dpro" title="C├íc lß║ºn quay tr╞░ß╗¢c">C├íc lß║ºn quay tr╞░ß╗¢c</a> 
+
+           <div class="dropdown"> 
+
+                   <button class="btn btn-default dropdown-toggle choi_ngay choi_ngay_orange" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"> 
+
+                       <i class="far fa-file-pdf"></i> In kß║┐t quß║ú 
+
+                       <span class="caret"></span> 
+
+                   </button> 
+
+                       <ul class="dropdown-menu" aria-labelledby="dropdownMenu1"> 
+
+     <li><a target="blank" href="https://media.vietlott.vn/main/04.2026/system/game.pdf.result/00717_max3dpro_a4_v2_00717.pdf">A4 (1 bß║ún / 1 trang)</a></li> 
+
+     <li><a target="blank" href="https://media.vietlott.vn/main/04.2026/system/game.pdf.result/00717_max3dpro_a5_v2_00717.pdf">A5 (2 bß║ún / 1 trang)</a></li> 
+
+     <li><a target="blank" href="https://media.vietlott.vn/main/04.2026/system/game.pdf.result/00717_max3dpro_a6_v2_00717.pdf">A6 (4 bß║ún / 1 trang)</a></li> 
+
+                       </ul> 
+
+             </div></td>
+
+         </div>
+
+             <div class="align_right_up_992"><a  class="btn_download" target="_self" href="/vi/trung-thuong/linh-thuong/quy-dinh-linh-thuong" title="─Éiß╗üu kiß╗çn l─⌐nh th╞░ß╗ƒng">─Éiß╗üu kiß╗çn l─⌐nh th╞░ß╗ƒng <i class="fas fa-angle-right"></i></a></div>
+
+                      </div> 
+
+                      <!-- /.content --> 
+
+                      <div class="footer hidden"> 
+
+                      </div> 
+
+                      <!-- /.footer --> 
+
+                  </div> 
+
+                  <!-- /.porlet --> 
+
+              </div> 
+
+              <!-- /.zone --> 
+
+          </div> 
+
+          <div class="row"> 
+
+              <div class="zone col-sm-12"> 
+
+              <hr> 
+
+                  <div class="porlet"> 
+
+                      <div class="header hidden"> 
+
+                          <div class="header-title"> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+                          <div class="chitietketqua_note"> 
+
+                             <p  style="font-weight:normal">  .</p> 
+
+                          </div><!-- /chitietketqua_note --> 
+
+                      </div> 
+
+                      <!-- /.content --> 
+
+                      <div class="footer hidden"> 
+
+                      </div> 
+
+                      <!-- /.footer --> 
+
+                  </div> 
+
+                  <!-- /.porlet --> 
+
+<style>
+
+   .Max3DPro_table td{vertical-align:top;}
+
+</style>
+
+
+
+  All <tr>:
+    row[0]: ['Giß║úi th╞░ß╗ƒng', 'Kß║┐t quß║ú', 'SL giß║úi', 'Gi├í trß╗ï']
+    row[1]: ['Giß║úi ─Éß║╖c biß╗çt', '237 056', '0', '2.000.000.000']
+    row[2]: ['Giß║úi phß╗Ñ ─Éß║╖c biß╗çt', '056 237', '0', '400.000.000']
+    row[3]: ['Giß║úi Nhß║Ñt', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 4 bß╗Ö ba sß╗æ 454 703 844 424', '3', '30.000.000']
+    row[4]: ['Giß║úi Nh├¼', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 6 bß╗Ö ba sß╗æ 193 889 810 715 184 050', '0', '10.000.000']
+    row[5]: ['Giß║úi Ba', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 8 bß╗Ö ba sß╗æ 674 077 935 066 243 579 031 427', '4', '4.000.000']
+    row[6]: ['Giß║úi t╞░', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 20 bß╗Ö ba sß╗æ 237 056 454 703 844 424 193 889 810 715 184 050 674 077 935 066 243 579 031 427', '59', '1.000.000']
+    row[7]: ['Giß║úi n─âm', 'Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 2 bß╗Ö ba sß╗æ 237 056', '671', '100.000']
+    row[8]: ['Giß║úi s├íu', 'Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 18 bß╗Ö ba sß╗æ 454 703 844 424 193 889 810 715 184 050 674 077 935 066 243 579 031 427', '5.325', '40.000']
+
+============================================================
+  [ALL VALUE FIELDS]
+============================================================
+  HtmlContent: None
+  InfoMessage: None
+  JsonData: 
+  Error: False
+  Target: _self
+  SaveFile: None
+  RetNumber: 0
+  RetNumber1: 0
+  RetNumber2: 0
+  RetNumber3: 0
+  RetNumber4: 0
+  RetNumber5: 0
+  RetDecimal: 0
+  RetDecimal1: 0
+  RetDecimal2: 0
+  RetDecimal3: 0
+  RetDecimal4: 0
+  RetDecimal5: 0
+  RetExtraParam: None
+  RetExtraParam1:                   <div class="porlet border"> 
+
+                      <div class="header"> 
+
+                          <div class="header-title text-c
+  RetExtraParam2:                   <div class="porlet"> 
+
+                      <div class="header hidden"> 
+
+                          <div class="header-title"> 
+
+  
+  RetExtraParam3: 00717
+  RetExtraParam4: None
+  RetExtraParam5: None
+  RetBoolean: False
+  RefKeyId: None
+  RetUrl: None
+  RetTarget: _self
+  FocusControl: None
+  RetObject: None
+  RetObject1: None
+  RetObject2: None
+  RetObject3: None
+  RetObject4: None
+  RetObject5: None
+  RetBytes: None
+
+============================================================
+  DEBUG Max 3D Pro - Ky 00717
+============================================================
+
+[STEP] Thu tat ca endpoint x method...
+
+  [XX] ServerSideDrawResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] GetDrawResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] DrawResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] GetResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] ServerSideGetDrawResult
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] ServerSideDrawResultNew
+       Vietlott.PlugIn.WebParts.Game3DProResultDetailWebPart,Vietlott.PlugIn.
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] ServerSideDrawResult
+       Vietlott.PlugIn.WebParts.Game3DResultDetailWebPart,Vietlott.PlugIn.Web
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [XX] GetDrawResult
+       Vietlott.PlugIn.WebParts.Game3DResultDetailWebPart,Vietlott.PlugIn.Web
+       Status=200 | {"error":{"Message":"This method is either not marked with an AjaxMethod or is not available.","Type":"System.NotSupport
+
+  [OK] ServerSideDrawResult
+       Vietlott.PlugIn.WebParts.GameMax3DProResultDetailWebPart,Vietlott.Plug
+       Status=200 | {"value":{"HtmlContent":null,"InfoMessage":null,"JsonData":"","Error":false,"Target":"_self","SaveFile":null,"RetNumber"
+
+  [??] GetDrawResult
+       Vietlott.PlugIn.WebParts.GameMax3DProResultDetailWebPart,Vietlott.Plug
+       Status=500 | <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+        <meta name="viewport" content="width=
+
+
+============================================================
+  THANH CONG!
+  Endpoint : https://vietlott.vn/ajaxpro/Vietlott.PlugIn.WebParts.GameMax3DProResultDetailWebPart,Vietlott.PlugIn.WebParts.ashx
+  Method   : ServerSideDrawResult
+  Keys     : ['HtmlContent', 'InfoMessage', 'JsonData', 'Error', 'Target', 'SaveFile', 'RetNumber', 'RetNumber1', 'RetNumber2', 'RetNumber3', 'RetNumber4', 'RetNumber5', 'RetDecimal', 'RetDecimal1', 'RetDecimal2', 'RetDecimal3', 'RetDecimal4', 'RetDecimal5', 'RetExtraParam', 'RetExtraParam1', 'RetExtraParam2', 'RetExtraParam3', 'RetExtraParam4', 'RetExtraParam5', 'RetBoolean', 'RefKeyId', 'RetUrl', 'RetTarget', 'FocusControl', 'RetObject', 'RetObject1', 'RetObject2', 'RetObject3', 'RetObject4', 'RetObject5', 'RetBytes']
+============================================================
+
+============================================================
+  [RetExtraParam1] Raw HTML:
+============================================================
+                  <div class="porlet border"> 
+
+                      <div class="header"> 
+
+                          <div class="header-title text-center border-bottom padding_top_30 padding_bottom_20"> 
+
+                              <div class="chitietketqua_title"> 
+
+                                 <img  src="https://media.vietlott.vn//main/logo/logomax3dpro.png" alt="Max3d Pro"> 
+
+                                   <h4>Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D Pro</h4>
+
+                                  <h5>Kß╗│ quay th╞░ß╗ƒng <b>#00717</b> ng├áy <b>23/04/2026</b></h5> 
+
+                              </div><!-- /chitietketqua_title --> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+                          <div class="box_kqtt_nd_chinh"> 
+
+                              <div class="tong_day_so_ket_qua text-center"> 
+
+                                  <div class="row"> 
+
+                                      <h5>Giß║úi ─Éß║╖c biß╗çt</h5> 
+
+                                      <div class="col-xs-6 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">2</span><span class="bong_tron tiny">3</span><span class="bong_tron tiny">7</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-6 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">5</span><span class="bong_tron tiny no-margin-right">6</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="clearfix visible-lg"></div> 
+
+                                      <div class="col-xs-12" style="text-align:center"><h5>Giß║úi Nhß║Ñt</h5></div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 "> 
+
+		                                        <span class="bong_tron tiny">4</span><span class="bong_tron tiny">5</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2" > 
+
+		                                        <span class="bong_tron tiny">7</span><span class="bong_tron tiny">0</span><span class="bong_tron tiny no-margin-right">3</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 ""> 
+
+		                                        <span class="bong_tron tiny">8</span><span class="bong_tron tiny">4</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2" > 
+
+		                                        <span class="bong_tron tiny">4</span><span class="bong_tron tiny">2</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="clearfix visible-lg"></div> 
+
+                                      <div class="col-xs-12" style="text-align:center"><h5>Giß║úi Nh├¼</h5></div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 " style="padding-right:10px"> 
+
+		                                        <span class="bong_tron tiny">1</span><span class="bong_tron tiny">9</span><span class="bong_tron tiny no-margin-right">3</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 align_left_up_768" style="padding-left:10px"> 
+
+		                                        <span class="bong_tron tiny">8</span><span class="bong_tron tiny">8</span><span class="bong_tron tiny no-margin-right">9</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">8</span><span class="bong_tron tiny">1</span><span class="bong_tron tiny no-margin-right">0</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 " style="padding-right:10px"> 
+
+		                                        <span class="bong_tron tiny">7</span><span class="bong_tron tiny">1</span><span class="bong_tron tiny no-margin-right">5</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 align_left_up_768" style="padding-left:10px"> 
+
+		                                        <span class="bong_tron tiny">1</span><span class="bong_tron tiny">8</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-4 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">5</span><span class="bong_tron tiny no-margin-right">0</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="clearfix visible-lg"></div> 
+
+                                      <div class="col-xs-12" style="text-align:center"><h5>Giß║úi Ba</h5></div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 "> 
+
+		                                        <span class="bong_tron tiny">6</span><span class="bong_tron tiny">7</span><span class="bong_tron tiny no-margin-right">4</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">7</span><span class="bong_tron tiny no-margin-right">7</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">9</span><span class="bong_tron tiny">3</span><span class="bong_tron tiny no-margin-right">5</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2 "> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">6</span><span class="bong_tron tiny no-margin-right">6</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">2</span><span class="bong_tron tiny">4</span><span class="bong_tron tiny no-margin-right">3</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">5</span><span class="bong_tron tiny">7</span><span class="bong_tron tiny no-margin-right">9</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">0</span><span class="bong_tron tiny">3</span><span class="bong_tron tiny no-margin-right">1</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-3 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">4</span><span class="bong_tron tiny">2</span><span class="bong_tron tiny no-margin-right">7</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                  </div> 
+
+                           <div class="btn_chuyendulieu"> 
+
+   <a class="btn_chuyendulieu_left" href="javascript:ClientDrawResult('00716');" title="Xem kß║┐t quß║ú kß╗│ quay tr╞░ß╗¢c"><i class="fas fa-angle-left"></i></a> 
+
+   <a class="btn_chuyendulieu_right tat-nutchuyen" title="─Éang l├á kß╗│ hiß╗çn tß║íi ch╞░a c├│ kß║┐t quß║ú kß╗│ quay sau"><i class="fas fa-angle-right"></i></a> 
+
+    </div><!-- /btn_chuyendulieu --> 
+
+                              </div><!-- /tong_day_so_ket_qua --> 
+
+                          <div class="header-title text-center padding_top_30"> 
+
+   <p   class="box_kqtt_nd_note color_red">C├íc con sß╗æ dß╗▒ th╞░ß╗ƒng phß║úi tr├╣ng vß╗¢i sß╗æ kß║┐t quß║ú theo ─æ├║ng thß╗⌐ tß╗▒ </p> 
+
+  		        <p><strong>Truyß╗ün H├¼nh Trß╗▒c Tiß║┐p Tr├¬n K├¬nh TodayTV - SCTV2</strong></p> 
+
+                 <strong><p>Tß╗½ 18h00 ΓÇô 18h30 Thß╗⌐ 3 - Thß╗⌐ 5 - Thß╗⌐ 7<strong></p> 
+
+                     </div>
+
+                 </div> 
+
+                     </div> 
+
+                      <!-- /.content --> 
+
+                      <div class="footer hidden"> 
+
+                      </div> 
+
+                      <!-- /.footer --> 
+
+                  </div> 
+
+                  <!-- /.porlet --> 
+
+
+
+  Parsed:
+    <h5> class=[]  text='Kß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026'
+    <h5> class=[]  text='Giß║úi ─Éß║╖c biß╗çt'
+    <h5> class=[]  text='Giß║úi Nhß║Ñt'
+    <h5> class=[]  text='Giß║úi Nh├¼'
+    <h5> class=[]  text='Giß║úi Ba'
+    <h4> class=[]  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D Pro'
+    <span> class=['bong_tron', 'tiny']  text='2'
+    <span> class=['bong_tron', 'tiny']  text='3'
+    <span> class=['bong_tron', 'tiny']  text='7'
+    <span> class=['bong_tron', 'tiny']  text='0'
+    <span> class=['bong_tron', 'tiny']  text='5'
+    <span> class=['bong_tron', 'tiny', 'no-margin-right']  text='6'
+    <span> class=['bong_tron', 'tiny']  text='4'
+    <span> class=['bong_tron', 'tiny']  text='5'
+    <div> class=['porlet', 'border']  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D ProKß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026Giß║úi ─Éß║╖c biß╗çt237056Giß║úi Nhß║Ñt45'
+    <div> class=['header']  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D ProKß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026'
+    <div> class=['header-title', 'text-center', 'border-bottom', 'padding_top_30', 'padding_bottom_20']  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D ProKß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026'
+    <div> class=['chitietketqua_title']  text='Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng Max 3D ProKß╗│ quay th╞░ß╗ƒng#00717ng├áy23/04/2026'
+    <div> class=['content']  text='Giß║úi ─Éß║╖c biß╗çt237056Giß║úi Nhß║Ñt454703844424Giß║úi Nh├¼193889810715184050Giß║úi Ba674077935066243579031427C├íc'
+    <div> class=['box_kqtt_nd_chinh']  text='Giß║úi ─Éß║╖c biß╗çt237056Giß║úi Nhß║Ñt454703844424Giß║úi Nh├¼193889810715184050Giß║úi Ba674077935066243579031427C├íc'
+    <div> class=['tong_day_so_ket_qua', 'text-center']  text='Giß║úi ─Éß║╖c biß╗çt237056Giß║úi Nhß║Ñt454703844424Giß║úi Nh├¼193889810715184050Giß║úi Ba674077935066243579031427'
+
+============================================================
+  [RetExtraParam2] Raw HTML:
+============================================================
+                  <div class="porlet"> 
+
+                      <div class="header hidden"> 
+
+                          <div class="header-title"> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+ <script>
+
+   function ShowMax3DPro()
+
+   {
+
+       document.getElementById('divMax3DPro').style.display='block';
+
+       document.getElementById('divMax3DProPlus').style.display='none';
+
+       document.getElementById('li3dPlus').className ='';
+
+       document.getElementById('li3d').className ='selected';
+
+       document.getElementById('a3dPlus').className ='linkTab';
+
+       document.getElementById('a3d').className ='linkTabSelected';
+
+   }
+
+   function ShowMax3DProPlus()
+
+   {
+
+       document.getElementById('divMax3DPro').style.display='none';
+
+       document.getElementById('divMax3DProPlus').style.display='block';
+
+       document.getElementById('li3d').className ='';
+
+       document.getElementById('li3dPlus').className ='selected';
+
+       document.getElementById('a3d').className ='linkTab';
+
+       document.getElementById('a3dPlus').className ='linkTabSelected';
+
+   }
+
+ </script>
+
+ <div class="chitietketqua_table Max3DPro_table table-responsive"> 
+
+     <div id="divMax3DProPlus">
+
+     <table class="table table-hover"> 
+
+         <thead> 
+
+             <tr> 
+
+                 <th nowrap>Giß║úi th╞░ß╗ƒng</th> 
+
+                 <th nowrap>Kß║┐t quß║ú</th> 
+
+                 <th nowrap class="text-right">SL giß║úi</th> 
+
+                 <th nowrap class="text-right">Gi├í trß╗ï</th> 
+
+             </tr> 
+
+         </thead> 
+
+         <tbody> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi ─Éß║╖c biß╗çt</td> 
+
+                 <td style="vertical-align:text-top">
+
+                       <div><span class="red">237</span> <span class="red">056</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">0</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">2.000.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi phß╗Ñ ─Éß║╖c biß╗çt</td> 
+
+                 <td style="vertical-align:text-top">
+
+                       <div><span class="red">056</span> <span class="red">237</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">0</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">400.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi Nhß║Ñt</td> 
+
+                 <td style="vertical-align:text-top">
+
+                       <div>Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 4 bß╗Ö ba sß╗æ</div>
+
+                       <div><span class="red">454</span> <span class="red">703</span> <span class="red">844</span> <span class="red">424</span>  </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">3</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">30.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi Nh├¼</td> 
+
+                 <td  style="vertical-align:text-top">
+
+                       Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 6 bß╗Ö ba sß╗æ
+
+                       <div> <span class="red">193</span> <span class="red">889</span> <span class="red">810</span> </div>
+
+                       <div> <span class="red">715</span> <span class="red">184</span> <span class="red">050</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">0</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">10.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi Ba</td> 
+
+                 <td  style="vertical-align:text-top">Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 8 bß╗Ö ba sß╗æ
+
+                       <div> <span class="red">674</span> <span class="red">077</span> <span class="red">935</span>  <span class="red">066</span> </div>
+
+                       <div> <span class="red">243</span> <span class="red">579</span> <span class="red">031</span>  <span class="red">427</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">4</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">4.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi t╞░</td> 
+
+                 <td  style="vertical-align:text-top">
+
+Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 20 bß╗Ö ba sß╗æ
+
+                       <div> <span class="red">237</span> <span class="red">056</span> <span class="red">454</span>  <span class="red">703</span> <span class="red">844</span> <span class="red">424</span> </div>
+
+                       <div> <span class="red">193</span> <span class="red">889</span>  <span class="red">810</span> <span class="red">715</span> <span class="red">184</span> <span class="red">050</span> </div>
+
+                       <div> <span class="red">674</span>  <span class="red">077</span> <span class="red">935</span> <span class="red">066</span> <span class="red">243</span> <span class="red">579</span>   </div>
+
+                       <div> <span class="red">031</span> <span class="red">427</span> </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">59</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">1.000.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi n─âm</td> 
+
+                 <td  style="vertical-align:text-top">Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 2 bß╗Ö ba sß╗æ 
+
+                       <div> <span class="red">237</span>  <span class="red">056</span>  </div>
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">671</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">100.000</td> 
+
+             </tr> 
+
+             <tr> 
+
+                 <td style="vertical-align:text-top">Giß║úi s├íu</td> 
+
+                 <td  style="vertical-align:text-top">Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 18 bß╗Ö ba sß╗æ 
+
+                       <div>  <span class="red">454</span>  <span class="red">703</span> <span class="red">844</span> <span class="red">424</span> <span class="red">193</span>  <span class="red">889</span>  </div>
+
+                       <div>  <span class="red">810</span> <span class="red">715</span> <span class="red">184</span> <span class="red">050</span> <span class="red">674</span>  <span class="red">077</span></div> 
+
+                       <div>   <span class="red">935</span> <span class="red">066</span> <span class="red">243</span> <span class="red">579</span> <span class="red">031</span>  <span class="red">427</span></div> 
+
+                 </td> 
+
+                 <td style="vertical-align:text-top;text-align:right">5.325</td> 
+
+                 <td style="vertical-align:text-top;text-align:right">40.000</td> 
+
+             </tr> 
+
+         </tbody> 
+
+     </table> 
+
+   </div>
+
+<style>.red{color:red !important;padding-right:12px;} .or{padding-right:10px !important;}</style>
+
+        <div class="extra-button">
+
+           <a class="choi_ngay" href="/vi/trung-thuong/ket-qua-trung-thuong/winning-number-max-3Dpro" title="C├íc lß║ºn quay tr╞░ß╗¢c">C├íc lß║ºn quay tr╞░ß╗¢c</a> 
+
+           <div class="dropdown"> 
+
+                   <button class="btn btn-default dropdown-toggle choi_ngay choi_ngay_orange" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"> 
+
+                       <i class="far fa-file-pdf"></i> In kß║┐t quß║ú 
+
+                       <span class="caret"></span> 
+
+                   </button> 
+
+                       <ul class="dropdown-menu" aria-labelledby="dropdownMenu1"> 
+
+     <li><a target="blank" href="https://media.vietlott.vn/main/04.2026/system/game.pdf.result/00717_max3dpro_a4_v2_00717.pdf">A4 (1 bß║ún / 1 trang)</a></li> 
+
+     <li><a target="blank" href="https://media.vietlott.vn/main/04.2026/system/game.pdf.result/00717_max3dpro_a5_v2_00717.pdf">A5 (2 bß║ún / 1 trang)</a></li> 
+
+     <li><a target="blank" href="https://media.vietlott.vn/main/04.2026/system/game.pdf.result/00717_max3dpro_a6_v2_00717.pdf">A6 (4 bß║ún / 1 trang)</a></li> 
+
+                       </ul> 
+
+             </div></td>
+
+         </div>
+
+             <div class="align_right_up_992"><a  class="btn_download" target="_self" href="/vi/trung-thuong/linh-thuong/quy-dinh-linh-thuong" title="─Éiß╗üu kiß╗çn l─⌐nh th╞░ß╗ƒng">─Éiß╗üu kiß╗çn l─⌐nh th╞░ß╗ƒng <i class="fas fa-angle-right"></i></a></div>
+
+                      </div> 
+
+                      <!-- /.content --> 
+
+                      <div class="footer hidden"> 
+
+                      </div> 
+
+                      <!-- /.footer --> 
+
+                  </div> 
+
+                  <!-- /.porlet --> 
+
+              </div> 
+
+              <!-- /.zone --> 
+
+          </div> 
+
+          <div class="row"> 
+
+              <div class="zone col-sm-12"> 
+
+              <hr> 
+
+                  <div class="porlet"> 
+
+                      <div class="header hidden"> 
+
+                          <div class="header-title"> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+                          <div class="chitietketqua_note"> 
+
+                             <p  style="font-weight:normal">  .</p> 
+
+                          </div><!-- /chitietketqua_note --> 
+
+                      </div> 
+
+                      <!-- /.content --> 
+
+                      <div class="footer hidden"> 
+
+                      </div> 
+
+                      <!-- /.footer --> 
+
+                  </div> 
+
+                  <!-- /.porlet --> 
+
+<style>
+
+   .Max3DPro_table td{vertical-align:top;}
+
+</style>
+
+
+
+  All <tr>:
+    row[0]: ['Giß║úi th╞░ß╗ƒng', 'Kß║┐t quß║ú', 'SL giß║úi', 'Gi├í trß╗ï']
+    row[1]: ['Giß║úi ─Éß║╖c biß╗çt', '237 056', '0', '2.000.000.000']
+    row[2]: ['Giß║úi phß╗Ñ ─Éß║╖c biß╗çt', '056 237', '0', '400.000.000']
+    row[3]: ['Giß║úi Nhß║Ñt', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 4 bß╗Ö ba sß╗æ 454 703 844 424', '3', '30.000.000']
+    row[4]: ['Giß║úi Nh├¼', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 6 bß╗Ö ba sß╗æ 193 889 810 715 184 050', '0', '10.000.000']
+    row[5]: ['Giß║úi Ba', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 8 bß╗Ö ba sß╗æ 674 077 935 066 243 579 031 427', '4', '4.000.000']
+    row[6]: ['Giß║úi t╞░', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 20 bß╗Ö ba sß╗æ 237 056 454 703 844 424 193 889 810 715 184 050 674 077 935 066 243 579 031 427', '59', '1.000.000']
+    row[7]: ['Giß║úi n─âm', 'Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 2 bß╗Ö ba sß╗æ 237 056', '671', '100.000']
+    row[8]: ['Giß║úi s├íu', 'Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 18 bß╗Ö ba sß╗æ 454 703 844 424 193 889 810 715 184 050 674 077 935 066 243 579 031 427', '5.325', '40.000']
+
+============================================================
+  [ALL VALUE FIELDS]
+============================================================
+  HtmlContent: None
+  InfoMessage: None
+  JsonData: 
+  Error: False
+  Target: _self
+  SaveFile: None
+  RetNumber: 0
+  RetNumber1: 0
+  RetNumber2: 0
+  RetNumber3: 0
+  RetNumber4: 0
+  RetNumber5: 0
+  RetDecimal: 0
+  RetDecimal1: 0
+  RetDecimal2: 0
+  RetDecimal3: 0
+  RetDecimal4: 0
+  RetDecimal5: 0
+  RetExtraParam: None
+  RetExtraParam1:                   <div class="porlet border"> 
+
+                      <div class="header"> 
+
+                          <div class="header-title text-c
+  RetExtraParam2:                   <div class="porlet"> 
+
+                      <div class="header hidden"> 
+
+                          <div class="header-title"> 
+
+  
+  RetExtraParam3: 00717
+  RetExtraParam4: None
+  RetExtraParam5: None
+  RetBoolean: False
+  RefKeyId: None
+  RetUrl: None
+  RetTarget: _self
+  FocusControl: None
+  RetObject: None
+  RetObject1: None
+  RetObject2: None
+  RetObject3: None
+  RetObject4: None
+  RetObject5: None
+  RetBytes: None

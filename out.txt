@@ -1,0 +1,404 @@
+
+============================================================
+  DEBUG Max 3D Classic - Ky 01071
+============================================================
+[ENDPOINT] Vietlott.PlugIn.WebParts.GameMax3DResultDetailWebPart,Vietlott.PlugIn.WebParts.ashx
+
+  Value keys: ['HtmlContent', 'InfoMessage', 'JsonData', 'Error', 'Target', 'SaveFile', 'RetNumber', 'RetNumber1', 'RetNumber2', 'RetNumber3', 'RetNumber4', 'RetNumber5', 'RetDecimal', 'RetDecimal1', 'RetDecimal2', 'RetDecimal3', 'RetDecimal4', 'RetDecimal5', 'RetExtraParam', 'RetExtraParam1', 'RetExtraParam2', 'RetExtraParam3', 'RetExtraParam4', 'RetExtraParam5', 'RetBoolean', 'RefKeyId', 'RetUrl', 'RetTarget', 'FocusControl', 'RetObject', 'RetObject1', 'RetObject2', 'RetObject3', 'RetObject4', 'RetObject5', 'RetBytes']
+
+============================================================
+  [RetExtraParam1] len=12076
+============================================================
+                  <div class="porlet border"> 
+
+                      <div class="header"> 
+
+                          <div class="header-title text-center border-bottom padding_top_30 padding_bottom_20"> 
+
+                              <div class="chitietketqua_title"> 
+
+                                 <img  src="https://media.vietlott.vn//main/04.2019/bcc/game/thumbnail_max3d-01.jpg" alt="Max 3D"> 
+
+                                   <h4>Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng MAX3D</h4>
+
+                                  <h5>Kß╗│ quay th╞░ß╗ƒng <b>#01071</b> ng├áy <b>24/04/2026</b></h5> 
+
+                              </div><!-- /chitietketqua_title --> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+                          <div class="box_kqtt_nd_chinh"> 
+
+                              <div class="tong_day_so_ket_qua text-center"> 
+
+                                  <div class="row"> 
+
+                                      <h5>Giß║úi ─Éß║╖c biß╗çt</h5> 
+
+                                      <div class="col-xs-6 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">6</span><span class="bong_tron tiny">7</span><span class="bong_tron tiny">1</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-6 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">7</span><span class="bong_tron tiny">8</span><span class="bong_tron tiny no-margin-right">8</span> 
+
+
+
+============================================================
+  [RetExtraParam2] len=12920
+============================================================
+                  <div class="porlet"> 
+
+                      <div class="header hidden"> 
+
+                          <div class="header-title"> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+ <script>
+
+   function ShowMax3d()
+
+   {
+
+       document.getElementById('divMax3D').style.display='block';
+
+       document.getElementById('divMax3DPlus').style.display='none';
+
+       document.getElementById('li3dPlus').className ='';
+
+       document.getElementById('li3d').className ='selected';
+
+       document.getElementById('a3dPlus').className ='linkTab';
+
+       document.getElementById('a3d').className ='linkTabSelected';
+
+       document.getElementById('divPrintMax3d').style.display ='block';
+
+       document.getElementById('divPrintMax3dPlus').style.display ='none';
+
+   }
+
+   function ShowMax3dPlus()
+
+   {
+
+       document.getElementById('divMax3D').style.display='none';
+
+       document.getElementById('divMax3DPlus').style.display='block';
+
+       document.getElementById('li3d').className ='';
+
+       document.getElementById('li3dPlus').className ='selected';
+
+       document.getElementById('a3d').className ='linkTab';
+
+       document.getElementById('a3dPlus').className ='linkTabSelected';
+
+       document.getElementById('divPrintMax3d').style.display ='none';
+
+       document.getElementById('divPrintMax3dPlus').style.display ='block';
+
+   }
+
+ </script>
+
+ <div class="chitietketqua_table max3D_table table-responsive"> 
+
+     <ul class="CssTab3d">
+
+           <li id="li3d" class="selected"><a id="a3d" class="linkTabSelected" href="javascript:ShowMax3d();">Max 3D</a></li>
+
+           <li id="li3dPlus"><a class="linkTab" id="a3dPlus" href="javascript:ShowMax3dPlus();">Max 3
+
+  --> Cac <tr> trong RetExtraParam2:
+    row[0]: ['Giß║úi th╞░ß╗ƒng', 'Kß║┐t quß║ú', 'SL giß║úi', 'Gi├í trß╗ï']
+    row[1]: ['Giß║úi ─Éß║╖c biß╗çt', '671 \xa0788', '20', '1.000.000']
+    row[2]: ['Giß║úi Nhß║Ñt', '701 \xa0901\xa0\xa0111\xa0\xa0730', '46', '350.000']
+    row[3]: ['Giß║úi Nh├¼', '633 277 990 182 639 147', '111', '210.000']
+    row[4]: ['Giß║úi Ba', '187 822 352 736 470 386 789 039', '123', '100.000']
+    row[5]: ['Giß║úi th╞░ß╗ƒng', 'Kß║┐t quß║ú', 'SL giß║úi', 'Gi├í trß╗ï']
+    row[6]: ['Giß║úi ─Éß║╖c biß╗çt', '671 788 hoß║╖c 788 671', '0', '1.000.000.000']
+    row[7]: ['Giß║úi Nhß║Ñt', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 4 bß╗Ö ba sß╗æ 701 901 111 730', '1', '40.000.000']
+    row[8]: ['Giß║úi Nh├¼', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 6 bß╗Ö ba  sß╗æ 633 277 990 182 63', '1', '10.000.000']
+    row[9]: ['Giß║úi Ba', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 8 bß╗Ö ba sß╗æ 187 822 352 736 470', '2', '5.000.000']
+    row[10]: ['Giß║úi t╞░', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 20 bß╗Ö ba sß╗æ 671 788 701 901 11', '31', '1.000.000']
+    row[11]: ['Giß║úi n─âm', 'Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 2 bß╗Ö ba sß╗æ 671 788', '360', '150.000']
+    row[12]: ['Giß║úi s├íu', 'Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 18 bß╗Ö ba sß╗æ 701 901 111 730 63', '3.747', '40.000']
+
+============================================================
+  [RetExtraParam3] len=5
+============================================================
+01071
+
+============================================================
+  [RetExtraParam4] len=0
+============================================================
+  (trong)
+
+============================================================
+  [RetExtraParam5] len=0
+============================================================
+  (trong)
+
+============================================================
+  [RetNumber / RetDecimal fields]
+============================================================
+  JsonData: 
+  RetNumber: 0
+  RetNumber1: 0
+  RetNumber2: 0
+  RetNumber3: 0
+  RetNumber4: 0
+  RetNumber5: 0
+  RetDecimal: 0
+  RetDecimal1: 0
+  RetDecimal2: 0
+  RetDecimal3: 0
+  RetDecimal4: 0
+  RetDecimal5: 0
+  RetObject: None
+  RetObject1: None
+  RetObject2: None
+  RetObject3: None
+  RetObject4: None
+  RetObject5: None
+
+============================================================
+  DEBUG Max 3D Classic - Ky 01071
+============================================================
+[ENDPOINT] Vietlott.PlugIn.WebParts.GameMax3DResultDetailWebPart,Vietlott.PlugIn.WebParts.ashx
+
+  Value keys: ['HtmlContent', 'InfoMessage', 'JsonData', 'Error', 'Target', 'SaveFile', 'RetNumber', 'RetNumber1', 'RetNumber2', 'RetNumber3', 'RetNumber4', 'RetNumber5', 'RetDecimal', 'RetDecimal1', 'RetDecimal2', 'RetDecimal3', 'RetDecimal4', 'RetDecimal5', 'RetExtraParam', 'RetExtraParam1', 'RetExtraParam2', 'RetExtraParam3', 'RetExtraParam4', 'RetExtraParam5', 'RetBoolean', 'RefKeyId', 'RetUrl', 'RetTarget', 'FocusControl', 'RetObject', 'RetObject1', 'RetObject2', 'RetObject3', 'RetObject4', 'RetObject5', 'RetBytes']
+
+============================================================
+  [RetExtraParam1] len=12076
+============================================================
+                  <div class="porlet border"> 
+
+                      <div class="header"> 
+
+                          <div class="header-title text-center border-bottom padding_top_30 padding_bottom_20"> 
+
+                              <div class="chitietketqua_title"> 
+
+                                 <img  src="https://media.vietlott.vn//main/04.2019/bcc/game/thumbnail_max3d-01.jpg" alt="Max 3D"> 
+
+                                   <h4>Kß║┐t quß║ú quay sß╗æ mß╗ƒ th╞░ß╗ƒng MAX3D</h4>
+
+                                  <h5>Kß╗│ quay th╞░ß╗ƒng <b>#01071</b> ng├áy <b>24/04/2026</b></h5> 
+
+                              </div><!-- /chitietketqua_title --> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+                          <div class="box_kqtt_nd_chinh"> 
+
+                              <div class="tong_day_so_ket_qua text-center"> 
+
+                                  <div class="row"> 
+
+                                      <h5>Giß║úi ─Éß║╖c biß╗çt</h5> 
+
+                                      <div class="col-xs-6 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">6</span><span class="bong_tron tiny">7</span><span class="bong_tron tiny">1</span> 
+
+                                          </div><!-- /day_so_ket_qua_v2 --> 
+
+                                      </div> 
+
+                                      <div class="col-xs-6 padding_2"> 
+
+                                          <div class="day_so_ket_qua_v2"> 
+
+		                                        <span class="bong_tron tiny">7</span><span class="bong_tron tiny">8</span><span class="bong_tron tiny no-margin-right">8</span> 
+
+
+
+============================================================
+  [RetExtraParam2] len=12920
+============================================================
+                  <div class="porlet"> 
+
+                      <div class="header hidden"> 
+
+                          <div class="header-title"> 
+
+                          </div> 
+
+                          <!-- /.header-title --> 
+
+                          <div class="header-tool"> 
+
+                          </div> 
+
+                          <!-- /.header-tool --> 
+
+                      </div> 
+
+                      <!-- /.header --> 
+
+                      <div class="content"> 
+
+ <script>
+
+   function ShowMax3d()
+
+   {
+
+       document.getElementById('divMax3D').style.display='block';
+
+       document.getElementById('divMax3DPlus').style.display='none';
+
+       document.getElementById('li3dPlus').className ='';
+
+       document.getElementById('li3d').className ='selected';
+
+       document.getElementById('a3dPlus').className ='linkTab';
+
+       document.getElementById('a3d').className ='linkTabSelected';
+
+       document.getElementById('divPrintMax3d').style.display ='block';
+
+       document.getElementById('divPrintMax3dPlus').style.display ='none';
+
+   }
+
+   function ShowMax3dPlus()
+
+   {
+
+       document.getElementById('divMax3D').style.display='none';
+
+       document.getElementById('divMax3DPlus').style.display='block';
+
+       document.getElementById('li3d').className ='';
+
+       document.getElementById('li3dPlus').className ='selected';
+
+       document.getElementById('a3d').className ='linkTab';
+
+       document.getElementById('a3dPlus').className ='linkTabSelected';
+
+       document.getElementById('divPrintMax3d').style.display ='none';
+
+       document.getElementById('divPrintMax3dPlus').style.display ='block';
+
+   }
+
+ </script>
+
+ <div class="chitietketqua_table max3D_table table-responsive"> 
+
+     <ul class="CssTab3d">
+
+           <li id="li3d" class="selected"><a id="a3d" class="linkTabSelected" href="javascript:ShowMax3d();">Max 3D</a></li>
+
+           <li id="li3dPlus"><a class="linkTab" id="a3dPlus" href="javascript:ShowMax3dPlus();">Max 3
+
+  --> Cac <tr> trong RetExtraParam2:
+    row[0]: ['Giß║úi th╞░ß╗ƒng', 'Kß║┐t quß║ú', 'SL giß║úi', 'Gi├í trß╗ï']
+    row[1]: ['Giß║úi ─Éß║╖c biß╗çt', '671 \xa0788', '20', '1.000.000']
+    row[2]: ['Giß║úi Nhß║Ñt', '701 \xa0901\xa0\xa0111\xa0\xa0730', '46', '350.000']
+    row[3]: ['Giß║úi Nh├¼', '633 277 990 182 639 147', '111', '210.000']
+    row[4]: ['Giß║úi Ba', '187 822 352 736 470 386 789 039', '123', '100.000']
+    row[5]: ['Giß║úi th╞░ß╗ƒng', 'Kß║┐t quß║ú', 'SL giß║úi', 'Gi├í trß╗ï']
+    row[6]: ['Giß║úi ─Éß║╖c biß╗çt', '671 788 hoß║╖c 788 671', '0', '1.000.000.000']
+    row[7]: ['Giß║úi Nhß║Ñt', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 4 bß╗Ö ba sß╗æ 701 901 111 730', '1', '40.000.000']
+    row[8]: ['Giß║úi Nh├¼', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 6 bß╗Ö ba  sß╗æ 633 277 990 182 63', '1', '10.000.000']
+    row[9]: ['Giß║úi Ba', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 8 bß╗Ö ba sß╗æ 187 822 352 736 470', '2', '5.000.000']
+    row[10]: ['Giß║úi t╞░', 'Tr├╣ng 2 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 20 bß╗Ö ba sß╗æ 671 788 701 901 11', '31', '1.000.000']
+    row[11]: ['Giß║úi n─âm', 'Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 2 bß╗Ö ba sß╗æ 671 788', '360', '150.000']
+    row[12]: ['Giß║úi s├íu', 'Tr├╣ng 1 bß╗Ö ba sß╗æ bß║Ñt kß╗│ trong 18 bß╗Ö ba sß╗æ 701 901 111 730 63', '3.747', '40.000']
+
+============================================================
+  [RetExtraParam3] len=5
+============================================================
+01071
+
+============================================================
+  [RetExtraParam4] len=0
+============================================================
+  (trong)
+
+============================================================
+  [RetExtraParam5] len=0
+============================================================
+  (trong)
+
+============================================================
+  [RetNumber / RetDecimal fields]
+============================================================
+  JsonData: 
+  RetNumber: 0
+  RetNumber1: 0
+  RetNumber2: 0
+  RetNumber3: 0
+  RetNumber4: 0
+  RetNumber5: 0
+  RetDecimal: 0
+  RetDecimal1: 0
+  RetDecimal2: 0
+  RetDecimal3: 0
+  RetDecimal4: 0
+  RetDecimal5: 0
+  RetObject: None
+  RetObject1: None
+  RetObject2: None
+  RetObject3: None
+  RetObject4: None
+  RetObject5: None

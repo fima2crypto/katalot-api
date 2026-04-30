@@ -5,4 +5,7 @@ python-dotenv
 fastapi
 uvicorn
 psycopg2-binary
+gspread
+pandas
+google-auth
 

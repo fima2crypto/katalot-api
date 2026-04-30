@@ -11,24 +11,28 @@ import argparse
 import requests
 from bs4 import BeautifulSoup
 
-BASE_URL  = "https://vietlott.vn"
-ASHX_655  = f"{BASE_URL}/ajaxpro/Vietlott.PlugIn.WebParts.Game655ResultDetailWebPart,Vietlott.PlugIn.WebParts.ashx"
-ASHX_ENV  = f"{BASE_URL}/ajaxpro/Vietlott.Utility.WebEnvironments,Vietlott.Utility.ashx"
-KEY       = "4212bda9"
-UA        = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+BASE_URL = "https://vietlott.vn"
+ASHX_655 = f"{BASE_URL}/ajaxpro/Vietlott.PlugIn.WebParts.Game655ResultDetailWebPart,Vietlott.PlugIn.WebParts.ashx"
+ASHX_ENV = f"{BASE_URL}/ajaxpro/Vietlott.Utility.WebEnvironments,Vietlott.Utility.ashx"
+KEY = "4212bda9"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 
 HEADERS_BASE = {
-    "User-Agent":       UA,
-    "Content-Type":     "application/json; charset=utf-8",
+    "User-Agent": UA,
+    "Content-Type": "application/json; charset=utf-8",
     "X-Requested-With": "XMLHttpRequest",
 }
 
 THU_FROM_WEEKDAY = {0: "T2", 1: "T3", 2: "T4", 3: "T5", 4: "T6", 5: "T7", 6: "CN"}
 
+
 def get_render_info():
     r = requests.post(
         ASHX_ENV,
-        headers={**HEADERS_BASE, "X-AjaxPro-Method": "ServerSideFrontEndCreateRenderInfo"},
+        headers={
+            **HEADERS_BASE,
+            "X-AjaxPro-Method": "ServerSideFrontEndCreateRenderInfo",
+        },
         data=json.dumps({"SiteId": "main.frontend.vi"}),
         timeout=10,
     )
@@ -63,14 +67,14 @@ def debug_ky(ky_quay: str):
     p1 = value.get("RetExtraParam1", "")
     soup1 = BeautifulSoup(p1, "html.parser")
 
-    print("\n" + "="*60)
+    print("\n" + "=" * 60)
     print("  [RetExtraParam1] Raw HTML:")
-    print("="*60)
+    print("=" * 60)
     print(p1)
 
-    print("\n" + "="*60)
+    print("\n" + "=" * 60)
     print("  [RetExtraParam1] Parsed:")
-    print("="*60)
+    print("=" * 60)
     ky_el = soup1.select_one("h5")
     if ky_el:
         raw = ky_el.get_text(strip=True)
@@ -78,8 +82,9 @@ def debug_ky(ky_quay: str):
         dm = re.search(r"(\d{2}/\d{2}/\d{4})", raw)
         if dm:
             from datetime import datetime
+
             ngay = datetime.strptime(dm.group(1), "%d/%m/%Y").date()
-            thu  = THU_FROM_WEEKDAY[ngay.weekday()]
+            thu = THU_FROM_WEEKDAY[ngay.weekday()]
             print(f"  → ngay={ngay}  thu={thu}")
     else:
         print("  ⚠️  Không tìm thấy thẻ <h5>")
@@ -90,7 +95,7 @@ def debug_ky(ky_quay: str):
         cls = span.get("class", [])
         print(f"  span class={cls}  text='{so}'")
         if so.isdigit():
-            if "active" in cls:
+            if "active" in cls:  # type: ignore
                 so_power = so.zfill(2)
             else:
                 so_chinh.append(so.zfill(2))
@@ -101,14 +106,14 @@ def debug_ky(ky_quay: str):
     p2 = value.get("RetExtraParam2", "")
     soup2 = BeautifulSoup(p2, "html.parser")
 
-    print("\n" + "="*60)
+    print("\n" + "=" * 60)
     print("  [RetExtraParam2] Raw HTML:")
-    print("="*60)
+    print("=" * 60)
     print(p2)
 
-    print("\n" + "="*60)
+    print("\n" + "=" * 60)
     print("  [RetExtraParam2] All <tr> rows:")
-    print("="*60)
+    print("=" * 60)
     for i, row in enumerate(soup2.select("table tr")):
         cols = [c.get_text(" ", strip=True) for c in row.select("td, th")]
         print(f"  row[{i}]: {cols}")

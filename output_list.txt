@@ -1,0 +1,732 @@
+[INFO] Lay RenderInfo...
+
+============================================================
+  PHAN 1: Thu method tren endpoint chinh (GameMax3DPro...)
+============================================================
+  [500] ServerSideGetDrawList (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawList (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetDrawList (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetDrawList (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideDrawList (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideDrawList (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetListDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetListDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetLatestDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetLatestDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetLatestDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetLatestDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetCurrentDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetCurrentDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetCurrentDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetCurrentDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetNewestDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetNewestDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawHistory (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawHistory (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetDrawHistory (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetDrawHistory (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawByDate (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawByDate (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideInit (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideInit (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] Init (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] Init (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideLoadData (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideLoadData (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] LoadData (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] LoadData (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+
+============================================================
+  PHAN 2: Thu WebPart khac (List/History...)
+============================================================
+
+============================================================
+  PHAN 3: Ky moi nhat - thu DrawId='' tren endpoint chinh
+============================================================
+  [OK] DrawId='' -> {"value":{"HtmlContent":null,"InfoMessage":null,"JsonData":"","Error":false,"Target":"_self","SaveFile":null,"RetNumber":0,"RetNumber1":0,"RetNumber2":0,"RetNumber3":0,"RetNumber4":0,"RetNumber5":0,"RetDecimal":0,"RetDecimal1":0,"RetDecimal2":0,"RetDecimal3":0,"RetDecimal4":0,"RetDecimal5":0,"RetExt
+[INFO] Lay RenderInfo...
+
+============================================================
+  PHAN 1: Thu method tren endpoint chinh (GameMax3DPro...)
+============================================================
+  [500] ServerSideGetDrawList (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawList (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetDrawList (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetDrawList (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideDrawList (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideDrawList (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetListDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetListDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetLatestDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetLatestDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetLatestDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetLatestDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetCurrentDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetCurrentDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetCurrentDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetCurrentDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetNewestDraw (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetNewestDraw (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawHistory (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawHistory (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetDrawHistory (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] GetDrawHistory (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawByDate (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideGetDrawByDate (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideInit (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideInit (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] Init (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] Init (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideLoadData (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] ServerSideLoadData (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] LoadData (payload#0)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+  [500] LoadData (payload#1)
+       <!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <title>Runtime Error</title>
+
+     
+
+
+============================================================
+  PHAN 2: Thu WebPart khac (List/History...)
+============================================================
+
+============================================================
+  PHAN 3: Ky moi nhat - thu DrawId='' tren endpoint chinh
+============================================================
+  [OK] DrawId='' -> {"value":{"HtmlContent":null,"InfoMessage":null,"JsonData":"","Error":false,"Target":"_self","SaveFile":null,"RetNumber":0,"RetNumber1":0,"RetNumber2":0,"RetNumber3":0,"RetNumber4":0,"RetNumber5":0,"RetDecimal":0,"RetDecimal1":0,"RetDecimal2":0,"RetDecimal3":0,"RetDecimal4":0,"RetDecimal5":0,"RetExt

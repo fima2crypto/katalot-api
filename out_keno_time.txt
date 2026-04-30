@@ -1,0 +1,18 @@
+=== Tim gio (HH:MM hoac HH:MM:SS) trong HTML ===
+Tat ca match: ['03:21:21', '21:53:35']
+
+=== Tim trong cac the header/title ===
+  <div> class=[]  text='vi => Content load from disk data catche at 28/04/2026 03:21:21'
+  <div> class=[]  text='Content save to disk for data catche at 27/04/2026 21:53:35'
+
+=== Tim dong chua gio trong raw HTML ===
+  <div style="display:none">.23 => CATCHE</div><div style="display:none">vi => Content load from disk data catche at 28/04/2026 03:21:21</div>
+  <div style="display:none">Content save to disk for data catche at 27/04/2026 21:53:35</div>
+
+=== Tim dong chua gio trong raw HTML ===
+  <div style="display:none">.23 => CATCHE</div><div style="display:none">vi => Content load from disk data catche at 28/04/2026 03:21:21</div>
+  <div style="display:none">Content save to disk for data catche at 27/04/2026 21:53:35</div>
+
+=== Tim dong chua gio trong raw HTML ===
+  <div style="display:none">.23 => CATCHE</div><div style="display:none">vi => Content load from disk data catche at 28/04/2026 03:21:21</div>
+  <div style="display:none">Content save to disk for data catche at 27/04/2026 21:53:35</div>
